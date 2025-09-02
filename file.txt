@@ -1,2 +1,3 @@
 My first Git file
 This is the second line
+Thi is a third line
