@@ -1,0 +1,11 @@
+# Ignore log files
+*.log
+
+# Ignore Python virtual environments
+venv/
+
+# Ignore OS files
+.DS_Store
+
+# Ignore environment variables
+.env
